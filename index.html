@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matel Cakes | Celebration cakes and pastries in Isolo, Lagos</title>
+<meta name="description" content="Wedding, graduation and birthday cakes, plus pastries, from a home-grown bakery in Oke Afa, Isolo, Lagos. Order on WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3A1D14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2396D3EC'/%3E%3Cpath d='M6 15h20v11H6z' fill='%23fff'/%3E%3Cpath d='M6 11h20v7a2 2 0 0 1-4 0 2 2 0 0 0-4 0v3a2 2 0 0 1-4 0v-3a2 2 0 0 0-4 0 2 2 0 0 1-4 0z' fill='%233A1D14'/%3E%3Cpath d='M15 4h2v7h-2z' fill='%23FFD45E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito+Sans:wght@400;700&family=Playwrite+NG+Modern:wght@400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sky: #96D3EC;        /* sampled from the hero photo's backdrop */
+  --sky-pale: #DDF1F9;
+  --chocolate: #3A1D14;
+  --cocoa: #6B4A3E;      /* secondary text */
+  --butter: #FFD45E;
+  --icing: #FFFFFF;
+  --alert: #9B1C1C;
+  --display: "Bagel Fat One", "Arial Rounded MT Bold", system-ui, sans-serif;
+  --body: "Nunito Sans", system-ui, sans-serif;
+  --piped: "Playwrite NG Modern", "Nunito Sans", cursive;
+  --gap: clamp(1.25rem, 5vw, 4rem);
+  --band: clamp(4rem, 9vw, 7.5rem);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 1.0625rem/1.6 var(--body); color: var(--chocolate); background: var(--icing); }
+h1, h2, h3, p, dl, dd, figure, fieldset, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; text-underline-offset: .2em; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--chocolate); outline-offset: 3px; }
+h2 { font: 400 clamp(2.2rem, 6vw, 3.6rem)/1.05 var(--display); text-wrap: balance; }
+.wrap { width: 100%; max-width: 77rem; margin-inline: auto; padding-inline: var(--gap); }
+.skip { position: absolute; left: -999px; z-index: 20; background: var(--butter); padding: .75rem 1rem; }
+.skip:focus { left: .5rem; top: .5rem; }
+.tbc { background: var(--butter); border-radius: .3em; padding: .05em .4em; font-size: .875rem; font-weight: 700; white-space: nowrap; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 3.25rem; padding: .7rem 1.5rem; border: 2px solid var(--chocolate); border-radius: 2rem; font-weight: 700; text-decoration: none; background: var(--icing); color: var(--chocolate); }
+.btn:hover { background: var(--butter); }
+.btn-main { background: var(--chocolate); color: var(--icing); }
+.btn-main:hover { background: #57301F; }
+.btn svg { width: 1.3rem; height: 1.3rem; fill: currentColor; flex: none; }
+
+/* Preview banner */
+.preview { background: var(--chocolate); color: var(--icing); font-size: .875rem; line-height: 1.4; }
+.preview .wrap { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding-block: .3rem; }
+.preview button { flex: none; width: 2.75rem; height: 2.75rem; margin-right: -.75rem; border: 0; background: none; color: inherit; font-size: 1.5rem; line-height: 1; }
+.preview button:focus-visible { outline-color: var(--butter); outline-offset: -4px; }
+
+/* Header */
+.top { position: sticky; top: 0; z-index: 10; background: var(--sky); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 4rem; gap: 1rem; flex-wrap: wrap; }
+.brand { font: 400 1.4rem/1 var(--display); text-decoration: none; padding-block: .6rem; }
+.menu-btn { min-height: 2.75rem; padding: 0 1.1rem; border: 2px solid var(--chocolate); border-radius: 2rem; background: none; font-weight: 700; }
+.nav { display: none; flex-basis: 100%; padding-bottom: 1rem; }
+.nav.open { display: block; }
+.nav a { display: block; padding: .7rem 0; font-weight: 700; text-decoration: none; font-size: 1.15rem; }
+.nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+
+/* Hero */
+.hero { background: var(--sky); position: relative; overflow: hidden; }
+.hero-copy { padding-top: 1.5rem; position: relative; z-index: 1; }
+.hero h1 { font: 400 clamp(5rem, 27.5vw, 13rem)/.8 var(--display); letter-spacing: -.02em; margin-left: -.03em; }
+.hero h1 span { display: block; }
+.hero p { font-size: clamp(1.2rem, 2.2vw, 1.5rem); line-height: 1.4; max-width: 24em; margin-top: clamp(1.5rem, 3vw, 2.5rem); text-wrap: balance; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.hero-photo { margin-top: -2.5rem; }
+.hero-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 30%; -webkit-mask: linear-gradient(transparent, #000 22%); mask: linear-gradient(transparent, #000 22%); }
+
+/* About */
+.about { padding-block: var(--band); }
+.about .wrap { display: grid; gap: 2rem; }
+.about p { font-size: clamp(1.2rem, 2.1vw, 1.45rem); line-height: 1.55; margin-top: 1.25rem; max-width: 34em; }
+.about img { width: 100%; aspect-ratio: 5/4; object-fit: cover; object-position: 50% 55%; border-radius: 1.5rem; }
+
+/* Cakes */
+.cakes { padding-bottom: var(--band); }
+.cakes-grid { display: grid; gap: 2.5rem; margin-top: 2rem; }
+.cake { display: flex; flex-direction: column; }
+.cake img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 1.5rem; }
+.cake-wedding img { aspect-ratio: 4/5; object-position: 50% 80%; }
+.cake-small img { aspect-ratio: 1; }
+.cake h3 { font: 400 1.65rem/1.15 var(--display); }
+.cake-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1rem; margin-top: 1rem; }
+.price { font-weight: 700; font-size: 1.15rem; }
+.cake p { color: var(--cocoa); margin-top: .25rem; }
+.cake a { align-self: flex-start; font-weight: 700; padding-block: .6rem; text-decoration-thickness: 2px; }
+.cake a:hover { background: var(--butter); }
+
+/* Gallery */
+.gallery { background: var(--sky-pale); padding-block: var(--band); }
+.shots { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 44vw; grid-auto-flow: dense; gap: .75rem; margin-top: 2rem; }
+.shots button { width: 100%; height: 100%; padding: 0; border: 0; border-radius: 1rem; overflow: hidden; background: var(--sky); display: block; }
+.shots .tall { grid-row: span 2; }
+.shots img { width: 100%; height: 100%; object-fit: cover; }
+.viewer { border: 0; padding: 0; background: none; color: var(--icing); max-width: min(92vw, 60rem); max-height: 94vh; margin: auto; overflow: visible; }
+.viewer::backdrop { background: rgb(58 29 20 / .92); }
+.viewer img { max-height: 74vh; max-width: 100%; width: auto; margin-inline: auto; border-radius: 1rem; }
+.viewer p { text-align: center; margin: .75rem auto; max-width: 40em; }
+.viewer-nav { display: flex; justify-content: center; gap: .6rem; }
+.viewer .btn { min-height: 2.75rem; padding: .3rem 1.2rem; border-color: var(--icing); }
+.viewer :focus-visible { outline-color: var(--butter); }
+
+/* Order */
+.order { background: var(--butter); padding-block: var(--band); }
+.order .lead { max-width: 36em; margin-top: 1rem; font-size: 1.15rem; }
+.order form { display: grid; gap: 1.5rem; margin-top: 2rem; }
+.pair { display: grid; gap: 1.5rem; }
+.field label, .field legend { display: block; font-weight: 700; margin-bottom: .4rem; padding: 0; }
+.opt { font-weight: 400; }
+.field input:not([type=radio]), .field select, .field textarea { width: 100%; min-height: 3.25rem; padding: .7rem 1rem; border: 2px solid var(--chocolate); border-radius: .9rem; background: var(--icing); }
+.field textarea { min-height: 6.5rem; resize: vertical; display: block; }
+.field select { appearance: none; background: var(--icing) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%233A1D14' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 1rem center/.8rem; padding-right: 2.5rem; }
+.field input[type=date] { appearance: none; -webkit-appearance: none; }
+.choices { display: flex; flex-wrap: wrap; gap: .6rem; }
+.choices label { position: relative; margin: 0; }
+.choices input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.choices span { display: flex; align-items: center; min-height: 2.9rem; padding: .3rem 1.1rem; border: 2px solid var(--chocolate); border-radius: 2rem; }
+.choices input:checked + span { background: var(--chocolate); color: var(--icing); }
+.choices input:focus-visible + span { outline: 3px solid var(--chocolate); outline-offset: 3px; }
+.err { color: var(--alert); font-weight: 700; margin-top: .4rem; }
+.err:empty { display: none; }
+[aria-invalid=true] { border-color: var(--alert) !important; }
+.hint { font-size: .95rem; margin-top: .4rem; }
+.order .btn-main { width: 100%; font-size: 1.125rem; min-height: 3.6rem; }
+.cake-live { text-align: center; }
+.cake-live svg { width: 100%; max-width: 22rem; margin-inline: auto; overflow: visible; }
+.cake-live figcaption { font-size: .95rem; max-width: 24em; margin: .5rem auto 0; }
+.cake-live [data-for] { display: none; }
+.cake-live [data-for].on { display: block; animation: land .3s ease-out; }
+@keyframes land { from { transform: translateY(-14px); opacity: 0; } }
+#piped text { font-family: var(--piped); fill: var(--chocolate); stroke: var(--chocolate); stroke-width: .9; stroke-linejoin: round; text-anchor: middle; }
+#piped.empty text { opacity: .5; }
+
+/* Pay */
+.pay { background: var(--sky); padding-block: clamp(3.5rem, 7vw, 5.5rem); }
+.pay ul { display: grid; gap: 1.75rem; margin-top: 2rem; }
+.pay li { display: grid; grid-template-columns: 3.5rem 1fr; gap: 0 1.1rem; align-items: start; }
+.pay li svg { width: 3.5rem; height: 3.5rem; }
+.pay h3 { font: 400 1.5rem/1.2 var(--display); }
+
+/* Visit */
+.visit { padding-block: var(--band); }
+.visit .wrap { display: grid; gap: 2rem; }
+.visit dl { margin-top: 1.5rem; display: grid; gap: 1.5rem; }
+.visit dt { font: 400 1.35rem/1.2 var(--display); margin-bottom: .3rem; }
+.hours { border-collapse: collapse; }
+.hours th { text-align: left; font-weight: 400; padding: .15rem 1.5rem .15rem 0; }
+.hours td { padding: .15rem 0; font-variant-numeric: tabular-nums; }
+.visit-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.map { border-radius: 1.5rem; overflow: hidden; background: var(--sky-pale); min-height: 22rem; position: relative; }
+.map p { position: absolute; inset: 0; display: grid; place-items: center; }
+.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Footer */
+.foot { background: var(--chocolate); color: var(--icing); padding-block: 3rem; }
+.foot .wrap { display: grid; gap: 1.5rem; }
+.foot-name { font: 400 clamp(2.4rem, 7vw, 3.6rem)/1 var(--display); }
+.social { display: flex; gap: .75rem; }
+.social a { width: 3rem; height: 3rem; display: grid; place-items: center; border-radius: 50%; background: var(--icing); color: var(--chocolate); }
+.social a:hover { background: var(--butter); }
+.social svg { width: 1.35rem; height: 1.35rem; fill: currentColor; }
+.foot :focus-visible { outline-color: var(--butter); }
+
+@media (min-width: 40rem) {
+  .pair { grid-template-columns: 1fr 1fr; }
+  .cakes-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem 1.75rem; }
+  .shots { grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(10rem, 21vw, 17.5rem); gap: 1rem; }
+  .pay ul { grid-template-columns: repeat(3, 1fr); }
+  .foot .wrap { grid-template-columns: 1fr auto; align-items: end; }
+}
+@media (min-width: 60rem) {
+  .menu-btn { display: none; }
+  .nav { display: flex; flex-basis: auto; gap: 1.75rem; padding: 0; }
+  .nav a { font-size: 1.0625rem; padding: .6rem 0; }
+  .hero .wrap { min-height: min(44rem, calc(100vh - 7rem)); display: flex; align-items: center; }
+  .hero-copy { padding-block: 2rem 4rem; }
+  .hero h1 { font-size: clamp(9rem, 16.5vw, 14.5rem); }
+  .hero-photo { position: absolute; margin: 0; right: 0; top: 0; bottom: 0; width: 48%; }
+  .hero-photo img { height: 100%; aspect-ratio: auto; object-position: 50% 32%; -webkit-mask: linear-gradient(90deg, transparent, #000 32%); mask: linear-gradient(90deg, transparent, #000 32%); }
+  .about .wrap { grid-template-columns: 1.15fr 1fr; gap: 5rem; align-items: center; }
+  .about img { aspect-ratio: 1; }
+  .cakes-grid { grid-template-columns: 5fr 3.5fr 3.5fr; }
+  .cake-wedding { grid-row: span 2; }
+  .cake-wedding img { flex: 1; min-height: 0; height: 0; aspect-ratio: auto; }
+  .cake-graduation { grid-column: span 2; }
+  .cake-graduation img { aspect-ratio: 2/1; object-position: 50% 75%; }
+  .order form { grid-template-columns: 1fr 1.25fr; column-gap: 5rem; }
+  .order form > * { grid-column: 2; }
+  .order form > .cake-live { grid-column: 1; grid-row: 1 / span 6; position: sticky; top: 6rem; align-self: start; }
+  .cake-live svg { max-width: 27rem; }
+  .visit .wrap { grid-template-columns: 1fr 1.4fr; gap: 5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cake-live [data-for].on { animation: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="preview" id="preview" role="region" aria-label="Preview notice">
+  <div class="wrap">
+    <p>Sample website preview. Photos are stock images; prices and contact details are placeholders.</p>
+    <button type="button" aria-label="Dismiss this notice">&times;</button>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main">Matel Cakes</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#cakes">Cakes</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pay">How to pay</a>
+      <a href="#visit">Visit</a>
+      <a href="#order">Order a cake</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1><span>Matel</span> <span>Cakes</span></h1>
+        <p>Baked in Isolo for the day you’ve been counting down to.</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#order">Order a cake</a>
+          <a class="btn" href="#visit" data-wa="Hello Matel Cakes, I’d like to ask about a cake."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1616690710400-a16d146927c5?auto=format&amp;fit=crop&amp;w=1000&amp;q=75"
+        srcset="https://images.unsplash.com/photo-1616690710400-a16d146927c5?auto=format&amp;fit=crop&amp;w=700&amp;q=70 700w, https://images.unsplash.com/photo-1616690710400-a16d146927c5?auto=format&amp;fit=crop&amp;w=1000&amp;q=75 1000w, https://images.unsplash.com/photo-1616690710400-a16d146927c5?auto=format&amp;fit=crop&amp;w=1500&amp;q=75 1500w"
+        sizes="(min-width: 60rem) 48vw, 100vw" width="1000" height="1500" fetchpriority="high"
+        alt="Tall speckled white cake with bright pink icing dripping down the sides, topped with cream swirls and chocolate sandwich cookies, on a white stand against a sky-blue backdrop">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div>
+        <h2>Home-grown in Oke Afa</h2>
+        <p>Matel Cakes is a small bakery in Oke Afa, Isolo. Since 2020 our team has been baking for weddings, graduations, birthdays and every other day worth a cake. Tell us who you’re celebrating, and we’ll put their name on it.</p>
+      </div>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&amp;fit=crop&amp;w=1000&amp;q=75" width="1000" height="1500"
+        alt="A hand piping white icing onto a round cake with petals shading from dark chocolate to cream, on a white cake stand">
+    </div>
+  </section>
+
+  <section class="cakes" id="cakes">
+    <div class="wrap">
+      <h2>What we bake</h2>
+      <div class="cakes-grid">
+        <article class="cake cake-wedding">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&amp;fit=crop&amp;w=1000&amp;q=75" width="1000" height="1500"
+            alt="Four-tier white wedding cake decorated with pink and cream roses, with sunlit trees behind">
+          <div class="cake-head"><h3>Wedding cakes</h3><span class="price">From ₦X</span></div>
+          <p>Tiers for the hall, sized to your guest list and matched to your colours.</p>
+          <a href="#order" data-type="Wedding cake">Order a wedding cake</a>
+        </article>
+        <article class="cake cake-graduation">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&amp;fit=crop&amp;w=1200&amp;q=75" width="1200" height="801"
+            alt="Seven graduates in black gowns seen from behind, throwing their caps into the evening sky">
+          <div class="cake-head"><h3>Graduation cakes</h3><span class="price">From ₦X</span></div>
+          <p>For convocation, sign-out day or the little one leaving nursery school.</p>
+          <a href="#order" data-type="Graduation cake">Order a graduation cake</a>
+        </article>
+        <article class="cake cake-small">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1577998474517-7eeeed4e448a?auto=format&amp;fit=crop&amp;w=800&amp;q=75" width="800" height="1200" style="object-position:50% 68%"
+            alt="Small white cake covered in chocolate shavings, topped with lit sparklers and a peeled tangerine">
+          <div class="cake-head"><h3>Birthday cakes</h3><span class="price">From ₦X</span></div>
+          <p>First birthdays, fortieths and all the ones between.</p>
+          <a href="#order" data-type="Birthday cake">Order a birthday cake</a>
+        </article>
+        <article class="cake cake-small">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&amp;fit=crop&amp;w=800&amp;q=75" width="800" height="533"
+            alt="Rows of golden-brown croissants on baking paper, seen from above">
+          <div class="cake-head"><h3>Pastries</h3><span class="price">From ₦X</span></div>
+          <p>Small bakes by the box, for the office or the party.</p>
+          <a href="#order" data-type="Pastries">Order pastries</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <h2>From sponge to showpiece</h2>
+      <ul class="shots">
+        <li class="tall"><button type="button"><img loading="lazy" src="https://images.unsplash.com/photo-1562777717-dc6984f65a63?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Lilac cake with buttercream flowers on top, surrounded by small iced cupcakes"></button></li>
+        <li><button type="button"><img loading="lazy" src="https://images.unsplash.com/photo-1604413191066-4dd20bedf486?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Mint-green cake with pink piped rosettes and a band of rainbow sprinkles, on a lace-edged stand"></button></li>
+        <li class="tall"><button type="button"><img loading="lazy" src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Three-tier white cake covered in strawberries and blueberries, with fairy lights behind"></button></li>
+        <li><button type="button"><img loading="lazy" src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Cake with a glossy orange glaze, topped with strawberries and a chocolate lattice"></button></li>
+        <li class="tall"><button type="button"><img loading="lazy" src="https://images.unsplash.com/photo-1627834377411-8da5f4f09de8?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Pale yellow cake with chocolate drips, yellow macarons and an ice cream cone on top"></button></li>
+        <li class="tall"><button type="button"><img loading="lazy" src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Rows of small round pastries topped with fresh fruit, cream and edible flowers, seen from above"></button></li>
+        <li><button type="button"><img loading="lazy" src="https://images.unsplash.com/photo-1604702433171-33756f3f3825?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Two-tier white wedding cake with ruffled icing and flowers, on a garden table"></button></li>
+        <li><button type="button"><img loading="lazy" src="https://images.unsplash.com/photo-1551404973-761c83cd8339?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Cupcakes in mint paper cases with swirls of pink, lilac and yellow icing"></button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap">
+      <h2>Order your cake</h2>
+      <p class="lead">Fill this in and we’ll open WhatsApp with your order typed out. Press send there, and we’ll reply with a price.</p>
+      <form id="order-form" novalidate>
+        <div class="pair">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" autocomplete="name" required aria-describedby="name-err">
+            <p class="err" id="name-err"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0801 234 5678" required aria-describedby="phone-err">
+            <p class="err" id="phone-err"></p>
+          </div>
+        </div>
+        <fieldset class="field">
+          <legend>What are we baking?</legend>
+          <div class="choices">
+            <label><input type="radio" name="type" value="Birthday cake" checked><span>Birthday cake</span></label>
+            <label><input type="radio" name="type" value="Wedding cake"><span>Wedding cake</span></label>
+            <label><input type="radio" name="type" value="Graduation cake"><span>Graduation cake</span></label>
+            <label><input type="radio" name="type" value="Pastries"><span>Pastries</span></label>
+            <label><input type="radio" name="type" value="Another celebration"><span>Another celebration</span></label>
+          </div>
+        </fieldset>
+        <div class="pair">
+          <div class="field">
+            <label for="date">Date needed</label>
+            <input id="date" name="date" type="date" required aria-describedby="date-err">
+            <p class="err" id="date-err"></p>
+          </div>
+          <div class="field">
+            <label for="size">Size or servings</label>
+            <select id="size" name="size" required aria-describedby="size-err">
+              <option value="">Choose one</option>
+              <option>Up to 10 people</option>
+              <option>10 to 25 people</option>
+              <option>25 to 50 people</option>
+              <option>50 to 100 people</option>
+              <option>More than 100 people</option>
+              <option>Not sure, please advise me</option>
+            </select>
+            <p class="err" id="size-err"></p>
+          </div>
+        </div>
+
+        <figure class="cake-live">
+          <svg viewBox="0 0 400 430" aria-hidden="true">
+            <!-- stand -->
+            <path d="M180 372h40l10 40h-60z" fill="#6DB9D8"/><ellipse cx="200" cy="414" rx="66" ry="11" fill="#6DB9D8"/>
+            <path d="M24 356c0 26 352 26 352 0z" fill="#6DB9D8"/><ellipse cx="200" cy="356" rx="176" ry="21" fill="#96D3EC"/>
+            <!-- main tier -->
+            <g data-for="cake">
+              <path d="M58 190v158c0 24 284 24 284 0V190z" fill="#fff"/>
+              <path d="M58 190v26c0 11 17 11 17 0 0-6 13-6 13 0v22c0 12 18 12 18 0v-14c0-7 15-7 15 0v5c0 11 18 11 18 0 0-6 15-6 15 0v8c0 11 17 11 17 0v-7c0-6 15-6 15 0v3c0 11 18 11 18 0v-5c0-6 14-6 14 0v15c0 11 18 11 18 0v-13c0-7 15-7 15 0v2c0 11 17 11 17 0v-6c0-6 14-6 14 0v19c0 12 18 12 18 0v-23c0-7 14-7 14 0 0 9 13 9 13 0v4c0 10 15 10 15 0V190z" fill="#3A1D14"/>
+              <ellipse cx="200" cy="190" rx="142" ry="22" fill="#57301F"/>
+              <g fill="#F7B6CB"><circle cx="66" cy="352" r="9"/><circle cx="86" cy="359" r="9"/><circle cx="107" cy="363" r="9"/><circle cx="129" cy="366" r="9"/><circle cx="152" cy="368" r="9"/><circle cx="176" cy="369" r="9"/><circle cx="200" cy="369" r="9"/><circle cx="224" cy="369" r="9"/><circle cx="248" cy="368" r="9"/><circle cx="271" cy="366" r="9"/><circle cx="293" cy="363" r="9"/><circle cx="314" cy="359" r="9"/><circle cx="334" cy="352" r="9"/></g>
+            </g>
+            <!-- birthday candles -->
+            <g data-for="Birthday cake">
+              <g fill="#fff"><path d="M126 132h11v56h-11z"/><path d="M194 122h11v62h-11z"/><path d="M262 132h11v56h-11z"/></g>
+              <g fill="#96D3EC"><path d="m126 145 11-7v9l-11 7zM126 163l11-7v9l-11 7zM194 137l11-7v9l-11 7zM194 157l11-7v9l-11 7zM262 145l11-7v9l-11 7zM262 163l11-7v9l-11 7z"/></g>
+              <g fill="#E8782A"><path d="M131.5 98c12 17 9 28 0 28s-12-11 0-28zM199.5 88c12 17 9 28 0 28s-12-11 0-28zM267.5 98c12 17 9 28 0 28s-12-11 0-28z"/></g>
+            </g>
+            <!-- wedding tiers -->
+            <g data-for="Wedding cake">
+              <path d="M104 116v68c0 18 192 18 192 0v-68z" fill="#fff"/><ellipse cx="200" cy="116" rx="96" ry="14" fill="#F3E9E4"/>
+              <path d="M146 48v66c0 12 108 12 108 0V48z" fill="#fff"/><ellipse cx="200" cy="48" rx="54" ry="9" fill="#F3E9E4"/>
+              <path d="M104 178c0 18 192 18 192 0v10c0 18-192 18-192 0zM146 106c0 12 108 12 108 0v8c0 12-108 12-108 0z" fill="#3A1D14"/>
+              <g fill="#F7B6CB"><circle cx="186" cy="36" r="15"/><circle cx="214" cy="34" r="17"/><circle cx="118" cy="112" r="16"/><circle cx="262" cy="184" r="17"/><circle cx="290" cy="178" r="14"/></g>
+              <g fill="#fff"><circle cx="201" cy="22" r="13"/><circle cx="142" cy="116" r="13"/><circle cx="279" cy="196" r="12"/></g>
+              <g fill="none" stroke="#C9698A" stroke-width="2.5" stroke-linecap="round"><path d="M180 36a6 6 0 1 1 6 6M208 34a7 7 0 1 1 7 7M112 112a6 6 0 1 1 6 6M256 184a7 7 0 1 1 7 7M285 178a5 5 0 1 1 5 5M196 22a5 5 0 1 1 5 5M137 116a5 5 0 1 1 5 5M274 196a5 5 0 1 1 5 5"/></g>
+            </g>
+            <!-- graduation cap -->
+            <g data-for="Graduation cake">
+              <path d="M150 132v42c0 20 100 20 100 0v-42z" fill="#1F4E66"/>
+              <path d="m200 88 104 36-104 38L96 124z" fill="#2B6785"/>
+              <path d="M200 124c30 2 62 6 78 14v34" fill="none" stroke="#fff" stroke-width="4"/><path d="M271 168h14l4 26h-22z" fill="#fff"/><circle cx="200" cy="124" r="5" fill="#fff"/>
+            </g>
+            <!-- another celebration: piped rosettes -->
+            <g data-for="Another celebration">
+              <g fill="#F7B6CB"><path d="M96 190c-6-16 6-20 16-38 10 18 22 22 16 38zM144 196c-6-16 6-20 16-38 10 18 22 22 16 38zM192 198c-6-16 6-20 16-38 10 18 22 22 16 38zM240 196c-6-16 6-20 16-38 10 18 22 22 16 38zM286 190c-6-16 4-20 13-36 9 16 19 20 13 36z"/></g>
+            </g>
+            <!-- pastry box -->
+            <g data-for="Pastries">
+              <path d="M66 204 86 96h228l20 108z" fill="#DDF1F9"/>
+              <g fill="#D98A3D"><path d="M84 212c0-52 68-52 68 0zM166 212c0-52 68-52 68 0zM248 212c0-52 68-52 68 0z"/></g>
+              <g fill="none" stroke="#A85F1E" stroke-width="5" stroke-linecap="round"><path d="M104 182c4 8 5 16 4 26M122 178v30M182 188c4 6 5 12 4 20M204 176v32M221 186c-3 6-4 14-3 22M268 182c4 8 5 16 4 26M290 180c-3 8-4 18-3 28"/></g>
+              <path d="M58 206h284v148c0 6-4 10-10 10H68c-6 0-10-4-10-10z" fill="#fff"/><path d="M58 206h284v12H58z" fill="#96D3EC"/>
+            </g>
+            <g id="piped"></g>
+          </svg>
+          <figcaption>A quick sketch of how your message could sit. We’ll agree the real design with you.</figcaption>
+        </figure>
+
+        <div class="field">
+          <label for="message">Message on the cake <span class="opt">(optional)</span></label>
+          <input id="message" name="message" maxlength="45" autocomplete="off" placeholder="Happy 30th, Tolu!" aria-describedby="message-hint">
+          <p class="hint" id="message-hint">Up to 45 characters. Watch it appear on the cake.</p>
+        </div>
+        <div class="field">
+          <label for="notes">Anything else we should know? <span class="opt">(optional)</span></label>
+          <textarea id="notes" name="notes" placeholder="Flavours, colours, allergies, pick-up time"></textarea>
+        </div>
+        <div>
+          <button class="btn btn-main" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Send order on WhatsApp</button>
+          <p class="hint" id="sent" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="pay" id="pay">
+    <div class="wrap">
+      <h2>How to pay</h2>
+      <ul>
+        <li>
+          <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="3" y="14" width="50" height="30" rx="5" fill="#fff"/><circle cx="28" cy="29" r="8" fill="#3A1D14"/><circle cx="12" cy="29" r="2.5" fill="#3A1D14"/><circle cx="44" cy="29" r="2.5" fill="#3A1D14"/></svg>
+          <div><h3>Cash</h3><p>Pay in person in Oke Afa.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M16 3h24v14H16z" fill="#fff"/><rect x="10" y="12" width="36" height="41" rx="5" fill="#3A1D14"/><rect x="15" y="17" width="26" height="12" rx="2" fill="#FFD45E"/><g fill="#fff"><circle cx="19" cy="36" r="2.5"/><circle cx="28" cy="36" r="2.5"/><circle cx="37" cy="36" r="2.5"/><circle cx="19" cy="45" r="2.5"/><circle cx="28" cy="45" r="2.5"/><circle cx="37" cy="45" r="2.5"/></g></svg>
+          <div><h3>POS</h3><p>Bring your card and pay on the machine.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 4 52 19H4z" fill="#3A1D14"/><path d="M9 23h7v18H9zM24.5 23h7v18h-7zM40 23h7v18h-7z" fill="#fff"/><path d="M4 44h48v8H4z" fill="#3A1D14"/></svg>
+          <div><h3>Bank transfer</h3><p>Ask us for the account details when you order.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div>
+        <h2>Visit or pick up</h2>
+        <dl>
+          <div><dt>Where</dt><dd>[Street address], Oke Afa,<br>Isolo, Lagos</dd></div>
+          <div><dt>Hours <span class="tbc" style="font-family:var(--body)">To confirm</span></dt>
+            <dd><table class="hours">
+              <tr><th scope="row">Monday to Friday</th><td>9am to 6pm</td></tr>
+              <tr><th scope="row">Saturday</th><td>9am to 5pm</td></tr>
+              <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+            </table></dd></div>
+          <div><dt>WhatsApp</dt><dd>+234 XXX XXX XXXX</dd></div>
+        </dl>
+        <div class="visit-actions">
+          <a class="btn btn-main" href="https://www.google.com/maps/search/?api=1&amp;query=Oke+Afa%2C+Isolo%2C+Lagos" target="_blank" rel="noopener">Open in Google Maps</a>
+          <a class="btn" href="#order" data-wa="Hello Matel Cakes, I’d like to arrange a pick-up."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Arrange a pick-up</a>
+        </div>
+      </div>
+      <div class="map">
+        <p>Map of Oke Afa, Isolo, Lagos</p>
+        <iframe title="Google Map of Oke Afa, Isolo, Lagos" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+          src="https://maps.google.com/maps?q=Oke%20Afa%2C%20Isolo%2C%20Lagos%2C%20Nigeria&amp;z=15&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p class="foot-name">Matel Cakes</p>
+      <p style="margin-top:.75rem">© 2026 Matel Cakes. Oke Afa, Isolo, Lagos.</p>
+      <p>Sample design by Abdulmaleek</p>
+    </div>
+    <div class="social">
+      <a href="#" aria-label="Instagram (placeholder link)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+      <a href="#" aria-label="Facebook (placeholder link)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+      <a href="#" aria-label="TikTok (placeholder link)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="Photo viewer">
+  <img alt="" id="viewer-img">
+  <p id="viewer-text" aria-live="polite"></p>
+  <div class="viewer-nav">
+    <button class="btn" type="button" data-step="-1">Previous</button>
+    <button class="btn" type="button" data-step="1">Next</button>
+    <button class="btn" type="button" data-close>Close</button>
+  </div>
+</dialog>
+
+<script>
+// The bakery's WhatsApp number: digits only, international format, no + or leading 0 (e.g. 2348012345678).
+const WHATSAPP_NUMBER = "234XXXXXXXXXX";
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const waLink = text => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+$$("[data-wa]").forEach(a => { a.href = waLink(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+$$(".social a").forEach(a => a.addEventListener("click", e => e.preventDefault()));
+
+// Preview banner: stays hidden for this visit only, so the next viewer still sees it
+const preview = $("#preview");
+try { if (sessionStorage.getItem("previewDismissed")) preview.hidden = true; } catch {}
+$("button", preview).addEventListener("click", () => {
+  preview.hidden = true;
+  try { sessionStorage.setItem("previewDismissed", "1"); } catch {}
+});
+
+// Phone menu
+const menuBtn = $(".menu-btn"), nav = $("#nav");
+const setMenu = open => {
+  nav.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", open);
+  menuBtn.textContent = open ? "Close" : "Menu";
+};
+menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+nav.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuBtn.focus(); }
+});
+
+// Gallery viewer
+const shots = $$(".shots button"), viewer = $("#viewer");
+let current = 0;
+const show = i => {
+  current = (i + shots.length) % shots.length;
+  const img = $("img", shots[current]);
+  $("#viewer-img").src = img.src.replace(/w=\d+/, "w=1400");
+  $("#viewer-img").alt = img.alt;
+  $("#viewer-text").textContent = img.alt;
+};
+shots.forEach((b, i) => b.addEventListener("click", () => { show(i); viewer.showModal(); }));
+viewer.addEventListener("click", e => {
+  const step = e.target.closest("[data-step]");
+  if (step) show(current + Number(step.dataset.step));
+  else if (e.target === viewer || e.target.closest("[data-close]")) viewer.close();
+});
+viewer.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight") show(current + 1);
+  if (e.key === "ArrowLeft") show(current - 1);
+});
+
+// Live cake: pipes the message onto the drawing, wrapping and sizing it to fit
+const form = $("#order-form"), piped = $("#piped"), SVG = "http://www.w3.org/2000/svg";
+function pipe() {
+  const typed = form.message.value.trim().replace(/\s+/g, " ");
+  const words = (typed || "Your message here").split(" ");
+  piped.classList.toggle("empty", !typed);
+  const line = (text, size) => {
+    const t = document.createElementNS(SVG, "text");
+    t.setAttribute("x", 200); t.setAttribute("font-size", size); t.textContent = text;
+    piped.append(t); return t;
+  };
+  for (let size = 30; size >= 7; size--) {
+    piped.replaceChildren();
+    const lines = [];
+    let t = null;
+    for (const w of words) {
+      if (t) {
+        const before = t.textContent;
+        t.textContent += " " + w;
+        if (t.getComputedTextLength() <= 236) continue;
+        t.textContent = before;
+      }
+      t = line(w, size); lines.push(t);
+    }
+    const step = size * 1.75;
+    const fits = lines.every(l => l.getComputedTextLength() <= 236) && lines.length * step <= 108;
+    if (fits || size === 7) {
+      lines.forEach((l, i) => {
+        l.setAttribute("y", 303 + size * .3 + (i - (lines.length - 1) / 2) * step);
+        if (l.getComputedTextLength() > 236) { // one very long word: squeeze it in
+          l.setAttribute("textLength", 236); l.setAttribute("lengthAdjust", "spacingAndGlyphs");
+        }
+      });
+      return;
+    }
+  }
+}
+function dressCake() {
+  const type = form.type.value;
+  $$(".cake-live [data-for]").forEach(g => {
+    const on = g.dataset.for === type || (g.dataset.for === "cake" && type !== "Pastries");
+    g.classList.toggle("on", on);
+  });
+}
+form.message.addEventListener("input", pipe);
+$$("[name=type]").forEach(r => r.addEventListener("change", dressCake));
+dressCake(); pipe();
+if (document.fonts) document.fonts.load('30px "Playwrite NG Modern"').then(pipe, () => {});
+
+// "Order a wedding cake" links choose that type in the form
+$$("a[data-type]").forEach(a => a.addEventListener("click", () => {
+  $(`[name=type][value="${a.dataset.type}"]`).checked = true;
+  dressCake();
+}));
+
+// Order form
+const now = new Date();
+const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, "0"), String(now.getDate()).padStart(2, "0")].join("-");
+form.date.min = today;
+const checks = {
+  name: v => v ? "" : "Enter your name.",
+  phone: v => /^\+?\d{10,14}$/.test(v.replace(/[\s()-]/g, "")) ? "" : "Enter a phone number with at least 10 digits, like 0801 234 5678.",
+  date: v => !v ? "Choose the date you need it." : v < today ? "Choose today or a later date." : "",
+  size: v => v ? "" : "Choose a size, or “Not sure, please advise me”."
+};
+// form.elements, because form.name is the form's own attribute
+const field = n => form.elements[n];
+const check = n => {
+  const msg = checks[n](field(n).value.trim());
+  $(`#${n}-err`).textContent = msg;
+  field(n).setAttribute("aria-invalid", msg ? "true" : "false");
+  return !msg;
+};
+Object.keys(checks).forEach(n => field(n).addEventListener("change", () => {
+  if (field(n).hasAttribute("aria-invalid")) check(n);
+}));
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const bad = Object.keys(checks).filter(n => !check(n));
+  if (bad.length) { $("#sent").textContent = ""; field(bad[0]).focus(); return; }
+  const v = n => field(n).value.trim();
+  const date = new Date(v("date") + "T12:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const text = [
+    "Hello Matel Cakes, I’d like to place an order.", "",
+    `Name: ${v("name")}`,
+    `Phone: ${v("phone")}`,
+    `Order: ${v("type")}`,
+    `Date needed: ${date}`,
+    `Size or servings: ${v("size")}`,
+    `Message on the cake: ${v("message") || "None"}`,
+    `Notes: ${v("notes") || "None"}`
+  ].join("\n");
+  const url = waLink(text);
+  const win = window.open(url, "_blank");
+  if (win) win.opener = null;
+  const link = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: "Open WhatsApp" });
+  $("#sent").replaceChildren(win ? "WhatsApp is open in a new tab. Press send there to place your order. Didn’t open? " : "Your order is ready to send. ", link);
+});
+</script>
+</body>
+</html>
